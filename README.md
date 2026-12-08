@@ -8,11 +8,25 @@
 
 ## Repository Structure
 
-* **`code/`**: Executable R Markdown (`.Rmd`) source scripts and rendered HTML output (`Borja&Daileg_LinearModels_FA7.Rmd`, `Borja&Daileg_LinearModels_FA8.Rmd`, `Borja&Daileg_LinearModels_FA8.html`).
-* **`data/`**: Raw Concrete Compressive Strength dataset (`Concrete_Data.xls`, $N = 1,030$).
-* **`output/`**: Exported diagnostic plots (`figures/`) and statistical summary tables (`tables/`) generated during the FA8 analysis.
-* **`report/`**: Final knitted PDF reports (`Borja&Daileg_LinearModels_FA7.pdf` and `Borja&Daileg_LinearModels_FA8.pdf`).
-* **`README.md`**: Repository documentation, methodology summary, and reproduction instructions.
+```text
+.
+├── README.md
+├── report/
+│   ├── Borja-Daileg_LinearModels_FA8.pdf   # Rendered PDF report
+│
+├── code/
+│   ├── Borja-Daileg_LinearModels_FA8s.R    # Standalone R script exporting all tables & figures
+│   └── Borja-Daileg_LinearModels_FA8.Rmd   # Complete R Markdown source file
+│   └── Borja-Daileg_LinearModels_FA8.html  # Rendered HTML report
+│
+├── data/
+│   └── Concrete_Compressive_Strength_Dataset.xlsx  # Compiled 4-sheet UCI dataset
+│
+├── output/
+│   ├── figures/                          # High-resolution plots (fig1 to fig10 .png)
+│   └── tables/                           # Exported tables (table1 to table17 .csv & .png + all 256 & 1030 models)
+└── README.md                             # Project overview, methodology, and reproduction guide
+```
 
 ---
 
