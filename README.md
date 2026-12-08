@@ -42,7 +42,7 @@
 
 ## Continuity from Formative Assessment 7 (FA7)
 
-In **Formative Assessment 7** (`code/Borja&Daileg_LinearModels_FA7.Rmd` and `report/Borja&Daileg_LinearModels_FA7.pdf`), exhaustive all-subsets regression across all $2^8 = 256$ candidate models and Bayesian Model Averaging across Occam's Window ($\Delta \text{BIC} \le 6$) identified and locked the parsimonious **minimum-BIC specification** ($k = 5$ predictors):
+In **Formative Assessment 7** (`Borja-Daileg_LinearModels_FA7.Rmd` and `Borja-Daileg_LinearModels_FA7.pdf`), exhaustive all-subsets regression across all $2^8 = 256$ candidate models and Bayesian Model Averaging across Occam's Window ($\Delta \text{BIC} \le 6$) identified and locked the parsimonious **minimum-BIC specification** ($k = 5$ predictors):
 
 $$\text{Strength} = \beta_0 + \beta_1 \text{Cement} + \beta_2 \text{Slag} + \beta_3 \text{FlyAsh} + \beta_4 \text{Water} + \beta_5 \text{Age} + \varepsilon$$
 
@@ -74,7 +74,7 @@ Following FA8 instructions, this exact specification is retained without repeati
 1. **Clone the Repository:** Run `git clone [https://github.com/arllainedaileg/Borja-Daileg_LinearModels_FA8.git](https://github.com/arllainedaileg/Borja-Daileg_LinearModels_FA8.git)` and navigate into `Borja-Daileg_LinearModels_FA8`.
 2. **Install Required R Packages:** Run `install.packages(c("dplyr", "tibble", "readxl", "knitr", "car", "lmtest", "sandwich"))` in RStudio.
 3. **Verify Local Data Path (Optional):** If knitting `code/Borja&Daileg_LinearModels_FA8.Rmd` from inside the `code/` subfolder, copy `data/Concrete_Data.xls` into `code/` or update `data_file <- "../data/Concrete_Data.xls"`. If missing locally, the script automatically downloads `Concrete_Data.xls` from the UCI repository.
-4. **Render the Report:** Open `code/Borja&Daileg_LinearModels_FA8.Rmd` in RStudio and click **Knit -> Knit to PDF** (or **Knit to HTML**), or run `rmarkdown::render("code/Borja&Daileg_LinearModels_FA8.Rmd", output_dir = "report")`.
+4. **Render the Report:** Open `code/Borja-Daileg_LinearModels_FA8.Rmd` in RStudio and click **Knit -> Knit to PDF** (or **Knit to HTML**), or run `rmarkdown::render("code/Borja&Daileg_LinearModels_FA8.Rmd", output_dir = "report")`.
 
 ---
 
