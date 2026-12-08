@@ -1,4 +1,4 @@
-# APM1205 Linear Models — Concrete Compressive Strength Analysis (FA7 & FA8)
+# APM1205 Linear Models — Concrete Compressive Strength Analysis (FA8)
 
 **Authors:** Rachelle Erika D. Borja & Kristine Arllaine S. Daileg  
 **Course:** APM1205 – Linear Models  
